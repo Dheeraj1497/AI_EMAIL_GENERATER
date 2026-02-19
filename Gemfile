@@ -30,6 +30,9 @@ gem "solid_cable"
 
 gem "ruby-openai"
 
+# CORS support for Next.js and external frontends
+gem "rack-cors"
+
 # Load local environment variables in development and test (keep .env out of git)
 gem "dotenv-rails", groups: [:development, :test]
 
