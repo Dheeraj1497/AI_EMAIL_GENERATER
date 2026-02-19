@@ -4,7 +4,7 @@ A full-stack application that leverages Google's Gemini AI to generate professio
 
 ## 🚀 Features
 
-- **AI-Powered Generation**: Uses the Gemini Pro 1.5/Flash model to craft emails with specific tones (Professional, Friendly, Formal).
+- **AI-Powered Generation**: Uses the Gemini Pro 2.5/Flash model to craft emails with specific tones (Professional, Friendly, Formal).
 - **Clean & Modern UI**: A responsive, dark-themed interface built with Next.js 14 and CSS Modules.
 - **Customizable Inputs**: Tailor emails by specifying recipient type, purpose, tone, and additional context.
 - **Instant Copy**: Copy generated emails to your clipboard with a single click.
